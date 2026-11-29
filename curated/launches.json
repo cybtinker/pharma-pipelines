@@ -73,12 +73,14 @@
   {
    "ticker": "ABBV",
    "drug": "Rinvoq vitiligo + alopecia",
-   "launch_year": 2027,
+   "launch_year": 2026,
    "est_sales": 2.0,
    "basis": "AbbVie management peak estimate",
    "likelihood": "likely",
-   "why": "An approved drug; the new vitiligo and alopecia uses are under FDA review.",
+   "why": "Approved for nonsegmental vitiligo on Nov 23, 2026; the alopecia areata use is still under FDA review.",
    "sources": [
+    "https://news.abbvie.com/",
+    "https://www.quantisnow.com/insight/fda-approval-for-rinvoq-issued-to-abbvie-6804697",
     "https://www.marketbeat.com/stocks/NYSE/ABBV/fda-events/",
     "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html"
    ]
@@ -469,9 +471,11 @@
    "est_sales": 1.5,
    "basis": "Our rough estimate",
    "likelihood": "likely",
-   "why": "Filed for accelerated approval with an FDA decision due Nov 30, 2026.",
+   "why": "Filed for accelerated approval; the FDA pushed its decision to no later than Feb 28, 2027 after a major amendment, with no safety or efficacy problem disclosed.",
    "sources": [
-    "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results"
+    "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results",
+    "https://pharmacally.com/vertex-povetacicept-fda-review-extended-iga-nephropathy/",
+    "https://www.techtimes.com/articles/331629/20261126/fda-delays-vertex-kidney-drug-povetacicept-three-months-after-major-amendment.htm"
    ]
   },
   {

@@ -417,7 +417,7 @@
   "latest_result": "Better facial and body repigmentation at week 52",
   "competitors": [
    "Opzelura (Incyte)",
-   "Rinvoq (AbbVie, under review)"
+   "Rinvoq (AbbVie, approved Nov 2026)"
   ],
   "sources": [
    "https://www.biotechreality.com/2026/11/pfizer-q3-2026-results.html",
@@ -516,20 +516,22 @@
   "drug": "Rinvoq (upadacitinib)",
   "illness": "Vitiligo, alopecia areata",
   "drug_type": "JAK inhibitor",
-  "stage": "Under FDA review",
-  "next_event": "US approvals",
+  "stage": "Approved for vitiligo 2026-11-23; alopecia areata under review",
+  "next_event": "Alopecia areata decision",
   "next_event_date": "2027-H1",
-  "latest_result": "Management sees ~$2B combined peak sales",
+  "latest_result": "FDA approved Rinvoq on Nov 23, 2026 as the first systemic (whole-body) treatment for nonsegmental vitiligo in adults and children 12+. Management sees ~$2B combined peak sales for vitiligo and alopecia",
   "competitors": [
    "Opzelura (Incyte)",
    "Litfulo (Pfizer)",
    "Olumiant (Lilly)"
   ],
   "sources": [
+   "https://news.abbvie.com/",
+   "https://www.quantisnow.com/insight/fda-approval-for-rinvoq-issued-to-abbvie-6804697",
    "https://www.marketbeat.com/stocks/NYSE/ABBV/fda-events/",
    "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html"
   ],
-  "needs_verification": null,
+  "needs_verification": "Alopecia areata decision timing (2027-H1) is carried over from earlier guidance; not reconfirmed this week.",
   "milestones": [
    {
     "date": "2026-02-03",
@@ -537,13 +539,18 @@
     "label": "Vitiligo filed"
    },
    {
+    "date": "2026-11-23",
+    "kind": "approval",
+    "label": "FDA approval, nonsegmental vitiligo"
+   },
+   {
     "date": "2027-H1",
     "kind": "approval",
-    "label": "Vitiligo / alopecia decisions"
+    "label": "Alopecia areata decision"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "An approved drug; the new vitiligo and alopecia uses are under FDA review."
+  "likelihood_why": "Approved for nonsegmental vitiligo on Nov 23, 2026; the alopecia areata use is still under FDA review."
  },
  {
   "ticker": "ABBV",
@@ -1784,27 +1791,34 @@
   "drug": "Povetacicept",
   "illness": "IgA nephropathy",
   "drug_type": "Dual BAFF/APRIL inhibitor",
-  "stage": "Under FDA priority review",
+  "stage": "Under FDA priority review (extended)",
   "next_event": "FDA decision",
-  "next_event_date": "2026-11-30",
-  "latest_result": "RAINIER Phase 3 interim analysis basis for filing",
+  "next_event_date": "2027-02-28",
+  "latest_result": "RAINIER Phase 3 interim analysis basis for filing. On Nov 25, 2026 Vertex said the FDA extended its review by up to three months after classing Vertex's answer to a late-cycle information request as a major amendment",
   "competitors": [
    "Atacicept (Vera)",
    "Sibeprenlimab (Otsuka)"
   ],
   "sources": [
-   "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results"
+   "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results",
+   "https://pharmacally.com/vertex-povetacicept-fda-review-extended-iga-nephropathy/",
+   "https://www.techtimes.com/articles/331629/20261126/fda-delays-vertex-kidney-drug-povetacicept-three-months-after-major-amendment.htm"
   ],
   "needs_verification": null,
   "milestones": [
    {
-    "date": "2026-11-30",
+    "date": "2026-11-25",
+    "kind": "filing",
+    "label": "FDA extends review by 3 months"
+   },
+   {
+    "date": "2027-02-28",
     "kind": "approval",
-    "label": "FDA decision date"
+    "label": "FDA decision date (new)"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Filed for accelerated approval with an FDA decision due Nov 30, 2026."
+  "likelihood_why": "Filed for accelerated approval; the FDA pushed its decision to no later than Feb 28, 2027 after a major amendment, with no safety or efficacy problem disclosed."
  },
  {
   "ticker": "VRTX",

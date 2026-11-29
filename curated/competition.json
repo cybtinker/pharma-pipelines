@@ -240,8 +240,10 @@
      "drug": "Rinvoq",
      "company": "AbbVie",
      "ticker": "ABBV",
-     "stage": "filed",
-     "note": null
+     "stage": "approved",
+     "note": "Nonsegmental vitiligo, approved Nov 23, 2026",
+     "source": "https://news.abbvie.com/",
+     "checked": "2026-11-29"
     },
     {
      "drug": "Litfulo",
