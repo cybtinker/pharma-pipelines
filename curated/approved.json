@@ -353,9 +353,10 @@
    "loe_note": "US generics not before 2032; already generic in India and others",
    "share": null,
    "share_src": null,
-   "note": "Q3 2026 -5%",
+   "note": "Q3 2026 -5%; FDA approved a 25 mg Ozempic pill for type 2 diabetes on Dec 3, 2026 (US launch Jan 2027)",
    "source": "https://www.i-mak.org/glp-1/",
-   "sales_src": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3"
+   "sales_src": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+   "note_src": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes"
   },
   {
    "ticker": "NVO",
