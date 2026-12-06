@@ -196,7 +196,7 @@
   "drug_type": "BCMA x CD3 bispecific antibody",
   "stage": "Approved (2023); Phase 3 confirmatory positive",
   "next_event": "Full MM-5 data at medical meeting",
-  "next_event_date": "2026-12",
+  "next_event_date": "2026-12-12",
   "latest_result": "MagnetisMM-32: ~68% progression-free at 18 months",
   "competitors": [
    "Etentamig (AbbVie)",
@@ -206,7 +206,8 @@
   "sources": [
    "https://www.biotechreality.com/2026/11/pfizer-q3-2026-results.html",
    "https://za.investing.com/news/stock-market-news/pfizer-q3-2026-slides-32-growth-in-new-products-guidance-raised-93CH-4547008",
-   "https://gloom.sh/stocks/pfe/transcripts/q3-2026"
+   "https://gloom.sh/stocks/pfe/transcripts/q3-2026",
+   "https://www.apoapenews.com/articles/ash-2026-company-presentations-guide-new-orleans/"
   ],
   "needs_verification": null,
   "milestones": [
@@ -221,9 +222,9 @@
     "label": "Phase 3 MM-32 positive"
    },
    {
-    "date": "2026-12",
+    "date": "2026-12-12",
     "kind": "readout",
-    "label": "MM-5 data at ASH"
+    "label": "MM-5 data at ASH (abstract 424)"
    }
   ],
   "likelihood": "likely",
@@ -620,19 +621,20 @@
   "drug": "Epkinly + R-CHOP",
   "illness": "DLBCL lymphoma (1st line)",
   "drug_type": "CD20 x CD3 bispecific antibody",
-  "stage": "Phase 3 positive",
-  "next_event": "Filing",
-  "next_event_date": "2027-Q1",
-  "latest_result": "51% lower risk of progression or death",
+  "stage": "Phase 3 positive; US filing delayed",
+  "next_event": "Extra independent review of trial data, then US filing (no new date)",
+  "next_event_date": null,
+  "latest_result": "51% lower risk of progression or death. Dec 4, 2026: after a pre-filing meeting, FDA feedback led AbbVie and Genmab to commission an extra independent assessment of the data before filing; no new filing date given.",
   "competitors": [
    "Columvi (Roche)",
    "Polivy (Roche)"
   ],
   "sources": [
+   "https://www.prnewswire.com/news-releases/abbvie-and-genmab-provide-update-on-epcoritamab-regulatory-timeline-302958180.html",
    "https://finance.yahoo.com/healthcare/articles/abbv-q3-earnings-call-highlights-140000099.html",
    "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html"
   ],
-  "needs_verification": null,
+  "needs_verification": "2027 launch year may slip because of the filing delay",
   "milestones": [
    {
     "date": "2026-10",
@@ -640,13 +642,13 @@
     "label": "Phase 3 positive"
    },
    {
-    "date": "2027-Q1",
+    "date": "2026-12-04",
     "kind": "filing",
-    "label": "Filing"
+    "label": "US filing delayed for extra data review"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Phase 3 met its goal: 51% lower risk of progression or death."
+  "likelihood_why": "Phase 3 met its goal (51% lower risk of progression or death), but the US filing is delayed while the FDA-requested extra review of the data is done."
  },
  {
   "ticker": "ABBV",
@@ -879,7 +881,7 @@
   "stage": "Approved 2026 (obesity)",
   "next_event": "FDA submission for obstructive sleep apnea",
   "next_event_date": "2026-12",
-  "latest_result": "China approved it for weight management (Nov 12, 2026), the first GLP-1 pill for obesity there; diabetes use still under review in China. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
+  "latest_result": "Canada approved it for weight management and type 2 diabetes (Dec 1, 2026). Launched in China (Dec 4, 2026) after approval there on Nov 12. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
   "competitors": [
    "Wegovy pill (Novo Nordisk)",
    "Zepbound (Lilly)"
@@ -888,7 +890,9 @@
    "https://www.pharmacytimes.com/view/oral-glp-1-orforglipron-approved-for-obesity",
    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
    "https://finviz.com/news/419221/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss",
-   "https://pharmaphorum.com/news/lilly-beats-novo-china-oral-glp-1-obesity"
+   "https://pharmaphorum.com/news/lilly-beats-novo-china-oral-glp-1-obesity",
+   "https://newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html",
+   "https://www.newsquawk.com/headlines/eli-lilly-lly-says-its-china-approved-oral-glp-1-weight-loss-drug-orforglipron-has-officially-launched-for-commercial-supply"
   ],
   "needs_verification": "Exact approval date not captured",
   "milestones": [
@@ -906,6 +910,16 @@
     "date": "2026-11-12",
     "kind": "approval",
     "label": "China approval, obesity"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "approval",
+    "label": "Canada approval, obesity and diabetes"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "start",
+    "label": "China launch"
    },
    {
     "date": "2026-12",
@@ -1243,16 +1257,17 @@
   "drug": "Icotyde (icotrokinra)",
   "illness": "Plaque psoriasis; psoriatic arthritis",
   "drug_type": "Oral IL-23 receptor peptide",
-  "stage": "Approved (psoriasis); Phase 3 PsA",
-  "next_event": "Psoriatic arthritis data",
-  "next_event_date": "2026-Q4",
-  "latest_result": "20,000+ patients started; J&J expects about $10B in sales",
+  "stage": "Approved (psoriasis); Phase 3 PsA positive",
+  "next_event": "ICONIC-PsA 2 results, then PsA filing",
+  "next_event_date": null,
+  "latest_result": "Nov 7, 2026: ICONIC-PsA 1 met its main goal in psoriatic arthritis, 58% ACR20 at week 16 vs 41% on placebo (69% at week 24). 20,000+ patients started on it for psoriasis; J&J expects about $10B in sales",
   "competitors": [
    "Skyrizi (AbbVie)",
    "Tremfya (J&J)",
    "Sotyktu (BMS)"
   ],
   "sources": [
+   "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide-302932455.html",
    "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks/",
    "https://www.biospace.com/j-js-innovative-medicines-carried-q3-as-medtech-disappoints-but-newer-medicines-absent"
   ],
@@ -1264,13 +1279,13 @@
     "label": "FDA approval, psoriasis"
    },
    {
-    "date": "2026-Q4",
+    "date": "2026-11-07",
     "kind": "readout",
-    "label": "Psoriatic arthritis data"
+    "label": "Phase 3 PsA positive (ICONIC-PsA 1)"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Already approved for psoriasis and broadly covered by insurers; arthritis data still to come."
+  "likelihood_why": "Already approved for psoriasis, and the first psoriatic arthritis Phase 3 met its main goal."
  },
  {
   "ticker": "JNJ",
@@ -2049,29 +2064,36 @@
   "drug": "Litifilimab",
   "illness": "Lupus (SLE and CLE)",
   "drug_type": "BDCA2 antibody",
-  "stage": "Phase 3",
-  "next_event": "TOPAZ-1 and -2 results",
-  "next_event_date": "2026-12",
-  "latest_result": "No Phase 3 results yet",
+  "stage": "Phase 3 positive in skin lupus (CLE); missed in SLE",
+  "next_event": "Talks with FDA on a skin-lupus (CLE) filing; full data at medical meetings",
+  "next_event_date": "2027",
+  "latest_result": "Dec 3, 2026: AMETHYST met its main goal in cutaneous (skin) lupus, CLASI-70 at week 24 (p=0.0001), plus all key secondary goals. Both SLE trials (TOPAZ-1 and TOPAZ-2) missed their main goal (SRI-4 at week 52) because placebo patients did better than expected.",
   "competitors": [],
   "sources": [
+   "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program",
+   "https://www.biopharminternational.com/view/biogen-s-litifilimab-hits-phase-3-goal-in-cutaneous-lupus-misses-in-systemic-lupus",
    "https://www.biopharmawatch.com/news/BIIB/biogen-reports-third-quarter-2026-results"
   ],
-  "needs_verification": null,
+  "needs_verification": "Sales estimate was set when SLE was still possible; may need to come down",
   "milestones": [
    {
-    "date": "2026-12",
+    "date": "2026-12-03",
     "kind": "readout",
-    "label": "SLE Phase 3 results"
+    "label": "SLE Phase 3s (TOPAZ-1/2) missed"
    },
    {
-    "date": "2027-H1",
+    "date": "2026-12-03",
     "kind": "readout",
-    "label": "CLE Phase 3 results"
+    "label": "CLE Phase 3 (AMETHYST) positive"
+   },
+   {
+    "date": "2027",
+    "kind": "filing",
+    "label": "Possible CLE filing"
    }
   ],
-  "likelihood": "unknown",
-  "likelihood_why": "Phase 3 results due in December 2026."
+  "likelihood": "likely",
+  "likelihood_why": "Phase 3 met its main goal in skin lupus (CLE), and Biogen plans to talk to the FDA about filing; the two systemic lupus trials missed, so the bigger SLE market is likely lost."
  },
  {
   "ticker": "BIIB",

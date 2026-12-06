@@ -92,11 +92,13 @@
    "est_sales": 1.0,
    "basis": "Our rough estimate",
    "likelihood": "likely",
-   "why": "Phase 3 met its goal: 51% lower risk of progression or death.",
+   "why": "Phase 3 met its goal (51% lower risk of progression or death), but the US filing is delayed while the FDA-requested extra review of the data is done.",
    "sources": [
+    "https://www.prnewswire.com/news-releases/abbvie-and-genmab-provide-update-on-epcoritamab-regulatory-timeline-302958180.html",
     "https://finance.yahoo.com/healthcare/articles/abbv-q3-earnings-call-highlights-140000099.html",
     "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html"
-   ]
+   ],
+   "needs_verification": "Launch year may slip from 2027 because of the filing delay"
   },
   {
    "ticker": "PFE",
@@ -299,8 +301,9 @@
    "est_sales": 5.0,
    "basis": "Half of J&J's ~$10B expectation (our haircut)",
    "likelihood": "likely",
-   "why": "Already approved for psoriasis and broadly covered by insurers; arthritis data still to come.",
+   "why": "Already approved for psoriasis, and the first psoriatic arthritis Phase 3 met its main goal.",
    "sources": [
+    "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide-302932455.html",
     "https://www.jnj.com/media-center/press-releases/johnson-johnson-q3-2026-earnings-ceo-and-cfo-prepared-remarks/",
     "https://www.biospace.com/j-js-innovative-medicines-carried-q3-as-medtech-disappoints-but-newer-medicines-absent"
    ]
@@ -534,11 +537,13 @@
    "launch_year": 2028,
    "est_sales": 1.0,
    "basis": "Our rough estimate",
-   "likelihood": "unknown",
-   "why": "Phase 3 results due in December 2026.",
+   "likelihood": "likely",
+   "why": "Phase 3 met its main goal in skin lupus (CLE), and Biogen plans to talk to the FDA about filing; the two systemic lupus trials missed, so the bigger SLE market is likely lost.",
    "sources": [
+    "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program",
     "https://www.biopharmawatch.com/news/BIIB/biogen-reports-third-quarter-2026-results"
-   ]
+   ],
+   "needs_verification": "Estimate set before SLE trials missed; likely too high for a CLE-only drug"
   },
   {
    "ticker": "BIIB",
