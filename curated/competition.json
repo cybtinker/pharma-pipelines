@@ -19,7 +19,7 @@
      "company": "Pfizer",
      "ticker": "PFE",
      "stage": "approved",
-     "note": null
+     "note": "MM-5 beat dara triplet (HR 0.56), Dec 2026"
     },
     {
      "drug": "Lynozyfic",
@@ -40,7 +40,7 @@
      "company": "J&J",
      "ticker": "JNJ",
      "stage": "approved",
-     "note": "different target"
+     "note": "different target; with Darzalex approved 2nd line+ Dec 10 2026"
     },
     {
      "drug": "Carvykti (CAR-T, BCMA)",
@@ -79,7 +79,7 @@
      "company": "AbbVie / Genmab",
      "ticker": "ABBV",
      "stage": "p3",
-     "note": "positive, filing 2027"
+     "note": "positive; US filing delayed for extra data review (Dec 2026)"
     },
     {
      "drug": "Columvi + Pola-R-CHP",
@@ -169,13 +169,13 @@
      "checked": "2026-11-09"
     },
     {
-     "drug": "CagriSema",
+     "drug": "Glemway (CagriSema)",
      "company": "Novo Nordisk",
      "ticker": "NVO",
-     "stage": "filed",
-     "note": "FDA decision expected Q4 2026",
-     "source": "https://lifesciencedaily.news/cagrisema-fda-review-novo-nordisk-nda-timeline-explained/",
-     "checked": "2026-11-09"
+     "stage": "approved",
+     "note": "FDA approved Dec 17, 2026; US launch early Jan 2027",
+     "source": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+     "checked": "2026-12-20"
     },
     {
      "drug": "MariTide (monthly)",
