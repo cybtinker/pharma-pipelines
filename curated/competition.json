@@ -169,13 +169,13 @@
      "checked": "2026-11-09"
     },
     {
-     "drug": "CagriSema",
+     "drug": "Glemway (CagriSema)",
      "company": "Novo Nordisk",
      "ticker": "NVO",
-     "stage": "filed",
-     "note": "FDA decision expected Q4 2026",
-     "source": "https://lifesciencedaily.news/cagrisema-fda-review-novo-nordisk-nda-timeline-explained/",
-     "checked": "2026-11-09"
+     "stage": "approved",
+     "note": "FDA approved Dec 17, 2026; US launch early Jan 2027",
+     "source": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+     "checked": "2026-12-20"
     },
     {
      "drug": "MariTide (monthly)",

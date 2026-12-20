@@ -107,18 +107,20 @@
  {
   "ticker": "MRNA",
   "drug": "Intismeran autogene (mRNA-4157, with Merck)",
-  "illness": "Melanoma (adjuvant), other cancers",
+  "illness": "Melanoma (adjuvant), bladder, kidney and lung cancers",
   "drug_type": "Personalized mRNA cancer therapy",
   "stage": "Phase 3 positive",
   "next_event": "Regulatory submissions with Merck",
   "next_event_date": "2027-H1",
-  "latest_result": "Phase 3 INTerpath-001: 42% lower risk of recurrence or death vs Keytruda alone (HR 0.58)",
+  "latest_result": "Phase 3 INTerpath-001: 42% lower risk of recurrence or death vs Keytruda alone (HR 0.58). Bladder cancer (INTerpath-005, Phase 1/2, 210 patients, Dec 17, 2026): met its interim efficacy bar for disease-free survival; no numbers given and no formal statistics yet. Kidney cancer data expected early 2027",
   "competitors": [],
   "sources": [
    "https://finviz.com/news/418243/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates",
    "https://www.marketbeat.com/stocks/NASDAQ/MRNA/fda-events/",
    "https://www.newswire.com/news/moderna-outlines-next-phase-of-growth-at-analyst-day-22888276",
-   "https://www.trefis.com/stock/mrna/articles/624900/why-is-moderna-stock-falling/2026-11-13"
+   "https://www.trefis.com/stock/mrna/articles/624900/why-is-moderna-stock-falling/2026-11-13",
+   "https://www.biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna",
+   "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/"
   ],
   "needs_verification": "Moderna gave no filing date at its Nov 12 Analyst Day; a Trefis report says Moderna is preparing to file by end of 2026. Page keeps H1 2027 until the company confirms.",
   "milestones": [
@@ -133,9 +135,19 @@
     "label": "Phase 3 positive at ESMO"
    },
    {
+    "date": "2026-12-17",
+    "kind": "readout",
+    "label": "Bladder cancer Phase 1/2 met interim goal"
+   },
+   {
     "date": "2027-H1",
     "kind": "filing",
     "label": "Filing (estimated)"
+   },
+   {
+    "date": "2027-H1",
+    "kind": "readout",
+    "label": "Kidney cancer readout (early 2027)"
    }
   ],
   "likelihood": "likely",
@@ -201,8 +213,8 @@
   "illness": "Multiple myeloma (relapsed)",
   "drug_type": "BCMA x CD3 bispecific antibody",
   "stage": "Approved (2023); Phase 3 confirmatory positive",
-  "next_event": "Full MM-32 data at ASH (LBA-5); talks with regulators on earlier-line use",
-  "next_event_date": "2026-12-15",
+  "next_event": "Regulatory filings for earlier-line use",
+  "next_event_date": null,
   "latest_result": "MagnetisMM-5 (ASH, Dec 12 2026): Elrexfio alone cut risk of progression or death 44% vs a daratumumab triplet (HR 0.56); 47% MRD-negative complete response vs 16%. MM-32: ~68% progression-free at 18 months",
   "competitors": [
    "Etentamig (AbbVie)",
@@ -214,7 +226,8 @@
    "https://www.biotechreality.com/2026/11/pfizer-q3-2026-results.html",
    "https://za.investing.com/news/stock-market-news/pfizer-q3-2026-slides-32-growth-in-new-products-guidance-raised-93CH-4547008",
    "https://gloom.sh/stocks/pfe/transcripts/q3-2026",
-   "https://www.apoapenews.com/articles/ash-2026-company-presentations-guide-new-orleans/"
+   "https://www.apoapenews.com/articles/ash-2026-company-presentations-guide-new-orleans/",
+   "https://www.curetoday.com/view/elrexfio-outperforms-standard-treatments-in-relapsed-myeloma"
   ],
   "needs_verification": null,
   "milestones": [
@@ -396,9 +409,10 @@
   ],
   "sources": [
    "https://www.biotechreality.com/2026/11/pfizer-q3-2026-results.html",
-   "https://gloom.sh/stocks/pfe/transcripts/q3-2026"
+   "https://gloom.sh/stocks/pfe/transcripts/q3-2026",
+   "https://www.biopharminternational.com/view/valneva-and-pfizer-s-lyme-disease-vaccine-lb6v-moves-toward-2027-regulatory-decisions"
   ],
-  "needs_verification": null,
+  "needs_verification": "Valneva said (Nov 24, 2026) a US filing is planned and it expects an FDA update in Q4 2026; no update seen as of Dec 20.",
   "milestones": [
    {
     "date": "2026-08",
@@ -527,12 +541,12 @@
  {
   "ticker": "ABBV",
   "drug": "Rinvoq (upadacitinib)",
-  "illness": "Vitiligo, alopecia areata",
+  "illness": "Vitiligo, alopecia areata, hidradenitis suppurativa",
   "drug_type": "JAK inhibitor",
   "stage": "Approved for vitiligo 2026-11-23; alopecia areata under review",
   "next_event": "Alopecia areata decision",
   "next_event_date": "2027-H1",
-  "latest_result": "FDA approved Rinvoq on Nov 23, 2026 as the first systemic (whole-body) treatment for nonsegmental vitiligo in adults and children 12+. Management sees ~$2B combined peak sales for vitiligo and alopecia",
+  "latest_result": "FDA approved Rinvoq on Nov 23, 2026 as the first systemic (whole-body) treatment for nonsegmental vitiligo in adults and children 12+. Management sees ~$2B combined peak sales for vitiligo and alopecia. Phase 3 Step-Up HS (Dec 16, 2026): in hidradenitis suppurativa after biologics failed, 48.9% hit the main goal (HiSCR 50) at week 16 vs 27.7% on placebo; more results in 2027 could support a filing",
   "competitors": [
    "Opzelura (Incyte)",
    "Litfulo (Pfizer)",
@@ -542,7 +556,8 @@
    "https://news.abbvie.com/",
    "https://www.quantisnow.com/insight/fda-approval-for-rinvoq-issued-to-abbvie-6804697",
    "https://www.marketbeat.com/stocks/NYSE/ABBV/fda-events/",
-   "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html"
+   "https://finance.yahoo.com/markets/stocks/articles/abbvie-abbv-q3-2026-earnings-211323080.html",
+   "https://www.ad-hoc-news.de/boerse/news/corporate-news/abbvie-stock-rinvoq-succeeds-in-late-stage-skin-trial/70682273"
   ],
   "needs_verification": "Alopecia areata decision timing (2027-H1) is carried over from earlier guidance; not reconfirmed this week.",
   "milestones": [
@@ -557,13 +572,18 @@
     "label": "FDA approval, nonsegmental vitiligo"
    },
    {
+    "date": "2026-12-16",
+    "kind": "readout",
+    "label": "Phase 3 HS positive (Step-Up HS)"
+   },
+   {
     "date": "2027-H1",
     "kind": "approval",
     "label": "Alopecia areata decision"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Approved for nonsegmental vitiligo on Nov 23, 2026; the alopecia areata use is still under FDA review."
+  "likelihood_why": "Approved for nonsegmental vitiligo on Nov 23, 2026; the alopecia areata use is under FDA review, and a Phase 3 in hidradenitis suppurativa met its main goal in Dec 2026."
  },
  {
   "ticker": "ABBV",
@@ -904,15 +924,17 @@
   "drug": "Foundayo (orforglipron)",
   "illness": "Obesity, type 2 diabetes",
   "drug_type": "Oral GLP-1 pill",
-  "stage": "Approved 2026 (obesity)",
+  "stage": "Approved 2026 (obesity in April, type 2 diabetes in December)",
   "next_event": "FDA submission for obstructive sleep apnea",
   "next_event_date": "2026-12",
-  "latest_result": "Canada approved it for weight management and type 2 diabetes (Dec 1, 2026). Launched in China (Dec 4, 2026) after approval there on Nov 12. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
+  "latest_result": "FDA approved Foundayo for type 2 diabetes (Lilly announced Dec 11, 2026), adding to its April 2026 obesity approval. Canada approved it for weight management and type 2 diabetes (Dec 1, 2026). Launched in China (Dec 4, 2026) after approval there on Nov 12. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
   "competitors": [
    "Wegovy pill (Novo Nordisk)",
    "Zepbound (Lilly)"
   ],
   "sources": [
+   "https://finviz.com/news/432839/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes",
+   "https://www.healio.com/news/endocrinology/20261211/foundayo-approved-for-treatment-of-type-2-diabetes",
    "https://www.pharmacytimes.com/view/oral-glp-1-orforglipron-approved-for-obesity",
    "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
    "https://finviz.com/news/419221/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss",
@@ -920,10 +942,10 @@
    "https://newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html",
    "https://www.newsquawk.com/headlines/eli-lilly-lly-says-its-china-approved-oral-glp-1-weight-loss-drug-orforglipron-has-officially-launched-for-commercial-supply"
   ],
-  "needs_verification": "Exact approval date not captured",
+  "needs_verification": "Exact day of the April 2026 obesity approval not captured; sleep apnea filing (planned by year-end) not yet confirmed",
   "milestones": [
    {
-    "date": "2026",
+    "date": "2026-04",
     "kind": "approval",
     "label": "FDA approval, obesity"
    },
@@ -938,6 +960,11 @@
     "label": "China approval, obesity"
    },
    {
+    "date": "2026-12",
+    "kind": "filing",
+    "label": "Sleep apnea filing planned"
+   },
+   {
     "date": "2026-12-01",
     "kind": "approval",
     "label": "Canada approval, obesity and diabetes"
@@ -948,9 +975,9 @@
     "label": "China launch"
    },
    {
-    "date": "2026-12",
-    "kind": "filing",
-    "label": "Sleep apnea filing planned"
+    "date": "2026-12-11",
+    "kind": "approval",
+    "label": "FDA approval, type 2 diabetes"
    }
   ]
  },
@@ -1082,15 +1109,18 @@
   "drug": "CagriSema",
   "illness": "Obesity, type 2 diabetes",
   "drug_type": "Amylin + GLP-1 injection",
-  "stage": "Filed, FDA decision expected by year-end",
-  "next_event": "FDA decision",
-  "next_event_date": "2026-Q4",
-  "latest_result": "REDEFINE: about 21-23% weight loss at 68 weeks; REDEFINE 9 (Nov 14, 2026): lower doses still gave about 21% weight loss; Novo still expects the FDA decision in Q4 2026",
+  "stage": "Approved 2026-12-17 (US, as Glemway)",
+  "next_event": "US launch",
+  "next_event_date": "2027-01",
+  "latest_result": "FDA approved Glemway (CagriSema) on Dec 17, 2026 for weight loss in adults with obesity, or overweight plus a weight-related illness; US launch early January 2027. REDEFINE 1: 22.7% average weight loss at 68 weeks vs 2.3% placebo, about 1 in 4 lost 30% or more. REDEFINE 9: lower doses about 21%",
   "competitors": [
    "Zepbound (Lilly)",
    "Retatrutide (Lilly)"
   ],
   "sources": [
+   "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+   "https://globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+   "https://www.drugs.com/history/glemway.html",
    "https://chemxplore.com/news/novo-nordisk-q3-2026-financial-report",
    "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
    "https://lifesciencedaily.news/cagrisema-fda-review-novo-nordisk-nda-timeline-explained/",
@@ -1110,18 +1140,18 @@
     "label": "REDEFINE 9 lower-dose Phase 3 results"
    },
    {
-    "date": "2026-Q4",
+    "date": "2026-12-17",
     "kind": "approval",
-    "label": "FDA decision expected"
+    "label": "FDA approval (Glemway)"
    },
    {
-    "date": "2027-Q1",
+    "date": "2027-01",
     "kind": "start",
-    "label": "US launch planned"
+    "label": "US launch (early January)"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Phase 3 REDEFINE showed about 21-23% weight loss and the FDA decision is expected by year-end."
+  "likelihood_why": "FDA approved it on Dec 17, 2026 (brand Glemway) after Phase 3 REDEFINE showed about 21-23% weight loss."
  },
  {
   "ticker": "NVO",
