@@ -436,14 +436,15 @@
   },
   {
    "ticker": "GILD",
-   "drug": "Anito-cel",
+   "drug": "Zenddmya (anito-cel)",
    "launch_year": 2027,
    "est_sales": 1.0,
    "basis": "Our rough estimate",
    "likelihood": "likely",
-   "why": "Filed with the FDA, decision due Dec 23, 2026.",
+   "why": "FDA approved it on Dec 22, 2026 (accelerated approval, still needs a confirmatory trial).",
    "sources": [
-    "https://www.zacks.com/stock/news/3019881/gild-beats-q3-earnings-on-hiv-strength-trodelvy-sales-growth"
+    "https://www.zacks.com/stock/news/3019881/gild-beats-q3-earnings-on-hiv-strength-trodelvy-sales-growth",
+    "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
    ]
   },
   {
@@ -603,21 +604,23 @@
    "est_sales": 0.3,
    "basis": "Our rough estimate",
    "likelihood": "unknown",
-   "why": "Phase 3 results due by year-end.",
+   "why": "One of two Phase 3 trials missed its main goal, so a filing is uncertain.",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+    "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm",
+    "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa"
    ]
   },
   {
    "ticker": "VTRS",
-   "drug": "Fast-acting meloxicam",
+   "drug": "Kladglo (fast-acting meloxicam)",
    "launch_year": 2027,
-   "est_sales": 0.2,
-   "basis": "Our rough estimate",
+   "est_sales": 0.5,
+   "basis": "Viatris: peak US sales up to $500M a year",
    "likelihood": "likely",
-   "why": "Viatris describes it as nearing approval.",
+   "why": "FDA approved it on Dec 22, 2026; launch expected Q1 2027.",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000053/exhibit991-3q26earningsrel.htm"
+    "https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000053/exhibit991-3q26earningsrel.htm",
+    "https://pharmaphorum.com/news/viatris-non-opioid-painkiller-kladglo-cleared-us"
    ]
   }
  ],

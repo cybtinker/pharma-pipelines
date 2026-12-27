@@ -55,6 +55,13 @@
      "ticker": "BMY",
      "stage": "approved",
      "note": "cell therapy, same target"
+    },
+    {
+     "drug": "Zenddmya (anito-cel, CAR-T, BCMA)",
+     "company": "Gilead / Kite",
+     "ticker": "GILD",
+     "stage": "approved",
+     "note": "cell therapy, same target; FDA accelerated approval Dec 22 2026"
     }
    ],
    "ct_terms": [

@@ -208,6 +208,31 @@
   "likelihood_why": "Phase 3 missed its main goal (6-23% efficacy) and Moderna stopped the program."
  },
  {
+  "ticker": "MRNA",
+  "drug": "mRNA-3927 (with Recordati)",
+  "illness": "Propionic acidemia (rare metabolic disease)",
+  "drug_type": "mRNA therapy",
+  "stage": "Pivotal study positive",
+  "next_event": "Talks with regulators on filings; full data at a medical meeting",
+  "next_event_date": "2027",
+  "latest_result": "Paramount registrational study (24 patients, about 12 months, Dec 24, 2026): 54% fewer metabolic crises and 52% fewer related hospital stays versus each patient's pretreatment period, both statistically significant; generally well tolerated. Recordati leads commercialization.",
+  "competitors": [],
+  "sources": [
+   "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html/",
+   "https://globalgenes.org/raredaily/moderna-and-recordatis-mrna-therapy-cuts-crises-in-rare-metabolic-disease-study-finds/"
+  ],
+  "needs_verification": "Study compared patients with their own pretreatment period, not a placebo group; filing date not given",
+  "milestones": [
+   {
+    "date": "2026-12-24",
+    "kind": "readout",
+    "label": "Pivotal study met main goal"
+   }
+  ],
+  "likelihood": "likely",
+  "likelihood_why": "Its registrational study met its main goal, and Moderna and Recordati plan to discuss filings with regulators."
+ },
+ {
   "ticker": "PFE",
   "drug": "Elrexfio (elranatamab)",
   "illness": "Multiple myeloma (relapsed)",
@@ -927,7 +952,7 @@
   "stage": "Approved 2026 (obesity in April, type 2 diabetes in December)",
   "next_event": "FDA submission for obstructive sleep apnea",
   "next_event_date": "2026-12",
-  "latest_result": "FDA approved Foundayo for type 2 diabetes (Lilly announced Dec 11, 2026), adding to its April 2026 obesity approval. Canada approved it for weight management and type 2 diabetes (Dec 1, 2026). Launched in China (Dec 4, 2026) after approval there on Nov 12. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
+  "latest_result": "European Commission approved Foundayo for weight management and type 2 diabetes (Lilly announced Dec 16, 2026); EU launches start by year-end, country by country. FDA approved Foundayo for type 2 diabetes (Lilly announced Dec 11, 2026), adding to its April 2026 obesity approval. Canada approved it for weight management and type 2 diabetes (Dec 1, 2026). Launched in China (Dec 4, 2026) after approval there on Nov 12. Phase 3 ATTAIN-OSA (Nov 9, 2026): cut sleep-apnea breathing interruptions by 44% without a CPAP machine and 28% with one (placebo 3-6%), with about 11% weight loss; Q3 2026 sales $184M",
   "competitors": [
    "Wegovy pill (Novo Nordisk)",
    "Zepbound (Lilly)"
@@ -940,7 +965,8 @@
    "https://finviz.com/news/419221/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss",
    "https://pharmaphorum.com/news/lilly-beats-novo-china-oral-glp-1-obesity",
    "https://newswire.ca/news-releases/lilly-s-foundayo-r-orforglipron-approved-as-canada-s-first-and-only-once-daily-glp-1-pill-for-weight-loss-819355194.html",
-   "https://www.newsquawk.com/headlines/eli-lilly-lly-says-its-china-approved-oral-glp-1-weight-loss-drug-orforglipron-has-officially-launched-for-commercial-supply"
+   "https://www.newsquawk.com/headlines/eli-lilly-lly-says-its-china-approved-oral-glp-1-weight-loss-drug-orforglipron-has-officially-launched-for-commercial-supply",
+   "https://finviz.com/news/434239/european-commission-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults"
   ],
   "needs_verification": "Exact day of the April 2026 obesity approval not captured; sleep apnea filing (planned by year-end) not yet confirmed",
   "milestones": [
@@ -978,6 +1004,11 @@
     "date": "2026-12-11",
     "kind": "approval",
     "label": "FDA approval, type 2 diabetes"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "approval",
+    "label": "EU approval, obesity and diabetes"
    }
   ]
  },
@@ -1741,30 +1772,32 @@
  },
  {
   "ticker": "GILD",
-  "drug": "Anito-cel (with Arcellx)",
+  "drug": "Zenddmya (anito-cel, from Arcellx)",
   "illness": "Relapsed multiple myeloma",
   "drug_type": "CAR-T cell therapy (BCMA)",
-  "stage": "Under FDA review",
-  "next_event": "FDA decision",
-  "next_event_date": "2026-12-23",
-  "latest_result": "Filed with FDA",
+  "stage": "Approved 2026-12-22 (US, accelerated approval)",
+  "next_event": "US launch; iMMagine-3 second-line trial may serve as confirmatory study",
+  "next_event_date": "2027",
+  "latest_result": "FDA granted accelerated approval on Dec 22, 2026 for multiple myeloma after at least 3 prior lines of treatment. In iMMagine-1, 95% of 113 patients responded and 61% had a complete response or better; median progression-free survival about 26.5 months (Carvykti 34.9 months in its own trial). Label shows no delayed parkinsonism or nerve palsies, a known Carvykti issue. Kite plans about 200 treatment centers.",
   "competitors": [
    "Carvykti (J&J/Legend)",
    "Abecma (BMS)"
   ],
   "sources": [
-   "https://www.zacks.com/stock/news/3019881/gild-beats-q3-earnings-on-hiv-strength-trodelvy-sales-growth"
+   "https://www.zacks.com/stock/news/3019881/gild-beats-q3-earnings-on-hiv-strength-trodelvy-sales-growth",
+   "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti",
+   "https://pharmaphorum.com/news/gilead-gets-fda-nod-safer-bcma-targeting-car-t"
   ],
   "needs_verification": null,
   "milestones": [
    {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "kind": "approval",
-    "label": "FDA decision date"
+    "label": "FDA accelerated approval (Zenddmya)"
    }
   ],
   "likelihood": "likely",
-  "likelihood_why": "Filed with the FDA, decision due Dec 23, 2026."
+  "likelihood_why": "FDA approved it on Dec 22, 2026 (accelerated approval, still needs a confirmatory trial)."
  },
  {
   "ticker": "GILD",
@@ -2242,24 +2275,26 @@
   "drug": "Opzelura (ruxolitinib cream) in HS",
   "illness": "Mild-to-moderate hidradenitis suppurativa",
   "drug_type": "Topical JAK inhibitor",
-  "stage": "Phase 3",
-  "next_event": "TRuE-HS1/2 results",
-  "next_event_date": "2026-Q4",
-  "latest_result": "No Phase 3 results yet",
+  "stage": "Phase 3 results mixed",
+  "next_event": "Talks with regulators on next steps; full data at medical meetings",
+  "next_event_date": "2027",
+  "latest_result": "Topline Dec 21, 2026: TRuE-HS1 met its main goal (HiSCR75 at week 16, p=0.0001) but TRuE-HS2 did not reach statistical significance. Pooled data favored the cream (p=0.0034). No filing announced.",
   "competitors": [],
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm"
+   "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm",
+   "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
+   "https://www.dermatologytimes.com/view/ruxolitinib-cream-shows-mixed-phase-3-results-in-mild-to-moderate-hs"
   ],
   "needs_verification": null,
   "milestones": [
    {
-    "date": "2026-Q4",
+    "date": "2026-12-21",
     "kind": "readout",
-    "label": "Phase 3 topline"
+    "label": "Phase 3 topline: one trial hit, one missed"
    }
   ],
   "likelihood": "unknown",
-  "likelihood_why": "Phase 3 results due by year-end."
+  "likelihood_why": "One of two Phase 3 trials missed its main goal, so a filing is uncertain."
  },
  {
   "ticker": "INCY",
@@ -2267,26 +2302,32 @@
   "illness": "Essential thrombocythemia; myelofibrosis",
   "drug_type": "Antibody",
   "stage": "Phase 3",
-  "next_event": "Phase 1 MF data",
-  "next_event_date": "2026-Q4",
-  "latest_result": "Phase 3 in ET started mid-2026",
+  "next_event": "Phase 3 in myelofibrosis after JAK inhibitors (EXCALIBUR-MF2) to start; JAK-naive MF Phase 3 in 2027",
+  "next_event_date": "2027",
+  "latest_result": "ASH 2026 (Dec 14): in essential thrombocythemia, 96% of type 1 CALR patients at 750 mg or more had a lasting blood-count response; in myelofibrosis, 40% at week 36 had at least 25% spleen shrinkage and half had symptoms cut by half or more. No dose-limiting side effects. Phase 3 in ET started mid-2026.",
   "competitors": [
    "Calytrix mutant-CALR antibody (Lilly, preclinical; deal announced Nov 16, 2026)"
   ],
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0000879169/000087916926000063/incy-q32026xexx991.htm",
-   "https://www.biospace.com/press-releases/calytrix-bio-enters-an-agreement-to-be-acquired-by-lilly-to-advance-outcomes-for-patients-living-with-essential-thrombocythemia-and-myelofibrosis"
+   "https://www.biospace.com/press-releases/calytrix-bio-enters-an-agreement-to-be-acquired-by-lilly-to-advance-outcomes-for-patients-living-with-essential-thrombocythemia-and-myelofibrosis",
+   "https://finviz.com/news/433431/incyte-presents-compelling-new-inca033989-data-demonstrating-deep-and-durable-responses-in-et-and-mf-and-latarcibart-data-showing-durable-bleed-reduction-at-ash-2026"
   ],
   "needs_verification": null,
   "milestones": [
    {
-    "date": "2026-Q4",
+    "date": "2026-12-14",
     "kind": "readout",
-    "label": "Phase 1 MF data"
+    "label": "Phase 1 ET and MF data at ASH"
+   },
+   {
+    "date": "2026-12",
+    "kind": "start",
+    "label": "MF Phase 3 (EXCALIBUR-MF2) start planned"
    }
   ],
   "likelihood": "unknown",
-  "likelihood_why": "Early but first-in-class; Phase 3 just started."
+  "likelihood_why": "Strong early data and first-in-class, but Phase 3 trials are just starting."
  },
  {
   "ticker": "INCY",
@@ -2314,21 +2355,34 @@
  },
  {
   "ticker": "VTRS",
-  "drug": "Fast-acting meloxicam",
+  "drug": "Kladglo (fast-acting meloxicam)",
   "illness": "Acute pain",
   "drug_type": "Oral NSAID (fast-acting)",
-  "stage": "Filed",
-  "next_event": "Approval and launch",
-  "next_event_date": null,
-  "latest_result": "Viatris lists a potential upcoming approval",
+  "stage": "Approved 2026-12-22 (US)",
+  "next_event": "US launch",
+  "next_event_date": "2027-Q1",
+  "latest_result": "FDA approved Kladglo (formerly MR-107A-02), a non-opioid pill for moderate-to-severe acute pain, on Dec 22, 2026. Viatris expects US launch in Q1 2027 and peak US sales of up to $500M a year.",
   "competitors": [],
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000053/exhibit991-3q26earningsrel.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000053/exhibit991-3q26earningsrel.htm",
+   "https://pharmaphorum.com/news/viatris-non-opioid-painkiller-kladglo-cleared-us",
+   "https://www.pharmalive.com/us-fda-approves-viatris-fast-acting-non-opioid-pill-for-acute-pain/"
   ],
-  "needs_verification": "Filing date and FDA decision date not stated",
-  "milestones": [],
+  "needs_verification": null,
+  "milestones": [
+   {
+    "date": "2026-12-22",
+    "kind": "approval",
+    "label": "FDA approval (Kladglo)"
+   },
+   {
+    "date": "2027-Q1",
+    "kind": "start",
+    "label": "US launch planned"
+   }
+  ],
   "likelihood": "likely",
-  "likelihood_why": "Viatris describes it as nearing approval."
+  "likelihood_why": "FDA approved it on Dec 22, 2026; launch expected Q1 2027."
  },
  {
   "ticker": "VTRS",
